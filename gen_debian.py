@@ -264,6 +264,15 @@ def wrap(lines):
 def main():
     tree = sys.argv[1]
     out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(tree, "debian")
+    # a module whose directory the tarball leaves empty (a private
+    # submodule, which the release does not check out) has no package
+    global LIBS
+    skipped = [m for m, *_ in LIBS
+               if not os.path.exists(os.path.join(tree, m, "VERSION.txt"))]
+    for m in skipped:
+        print(f"gen_debian.py: {m} is not in the tarball, left out",
+              file=sys.stderr)
+    LIBS = [l for l in LIBS if l[0] not in skipped]
     sover = {base: soversion(tree, d) for d, base, _, _, _, _ in LIBS}
     runtime = {base: base + sover[base] for base in sover}
     # (module) -> [(library package, library file)] of the wrapped projects

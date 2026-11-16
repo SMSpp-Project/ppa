@@ -59,6 +59,10 @@ after the release of the umbrella whose packages it built.
 
 ### Fixed
 
+- `gen_debian.py` leaves out a module whose directory the tarball leaves
+  empty, a private submodule that the release does not check out (e.g.,
+  `BDMinQuadSolver`), where it stopped on its missing `VERSION.txt`
+
 - the package is configured with `BUILD_TESTING` off: the unit tests of
   the modules are not part of it, and the one of SATBlock downloads its
   instances while building, which a builder of Launchpad, having no
