@@ -148,6 +148,12 @@ LIBS = [
      "scenario reduction Solver for SMS++",
      "The Solver that replaces the scenarios of a stochastic Block with a\n"
      "smaller set of representative ones."),
+    ("BDMinQuadSolver", "libsmspp-bdmq",
+     ["libsmspp"], [],
+     "bundle master Solver for SMS++ based on BDMinQuad",
+     "The Solver of the master problem of the bundle methods that solves it\n"
+     "with BDMinQuad, an active-set method for the disaggregated master with\n"
+     "a box, a lower bound on each component and a level."),
 ]
 
 # the libraries that any tool needs to read a configuration naming a Solver

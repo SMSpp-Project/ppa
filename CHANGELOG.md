@@ -18,6 +18,10 @@ after the release of the umbrella whose packages it built.
   `ablemon/mk-ppa-source`; `libsmspp-mcflemon-dev` and the build of the
   umbrella depend on `ablemon-dev (>= 1.9.0)` in place of `liblemon-dev`
 
+- `libsmspp-bdmq`, the package of the new module `BDMinQuadSolver` (the
+  Solver of the master problem of the bundle methods based on BDMinQuad),
+  depending on `libsmspp`
+
 - `libsmspp-hqp`, the package of the new module `HQPBlock` (the Block and
   the Solver of hierarchical quadratic programs), depending on `libsmspp`
 
