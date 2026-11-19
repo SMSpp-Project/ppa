@@ -22,6 +22,10 @@ after the release of the umbrella whose packages it built.
   Solver of the master problem of the bundle methods based on BDMinQuad),
   depending on `libsmspp`
 
+- `libsmspp-csp`, the package of the new module `CSPBlock` (the Block of
+  the constraint satisfaction problems of constraint programming),
+  depending on `libsmspp`
+
 - `libsmspp-hqp`, the package of the new module `HQPBlock` (the Block and
   the Solver of hierarchical quadratic programs), depending on `libsmspp`
 

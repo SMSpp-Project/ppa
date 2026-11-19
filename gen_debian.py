@@ -101,6 +101,12 @@ LIBS = [
      "The Block of a hierarchical (lexicographic) quadratic program, written\n"
      "as one model in the original variables that goes from a level to the\n"
      "next one by Modification, and the Solver of its levels."),
+    ("CSPBlock", "libsmspp-csp", ["libsmspp"], [],
+     "constraint programming (CP) Block for SMS++",
+     "The Block of the constraint satisfaction problems of constraint\n"
+     "programming and of their weighted version: finite domains, a catalogue\n"
+     "of constraints (tables, linear, alldifferent, element, cumulative),\n"
+     "each hard or soft, read from a subset of FlatZinc."),
     ("MILPSolver", "libsmspp-milp", ["libsmspp"],
      ["libhighs-dev", "libdaqp-dev", "libqpoases-dev"],
      "MILP Solvers for SMS++",
