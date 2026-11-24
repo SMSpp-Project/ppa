@@ -96,6 +96,11 @@ LIBS = [
      "The Block of the multiple knapsack assignment problem, whose knapsacks\n"
      "are BinaryKnapsackBlock and each of which takes at most one class of\n"
      "items."),
+    ("GeneralizedAssignmentBlock", "libsmspp-gab", ["libsmspp-bkb"], [],
+     "generalized assignment Block for SMS++",
+     "The Block of the generalized assignment problem, which assigns each\n"
+     "job to one agent within its capacity, one BinaryKnapsackBlock per\n"
+     "agent."),
     ("HQPBlock", "libsmspp-hqp", ["libsmspp"], [],
      "hierarchical QP Block and Solver for SMS++",
      "The Block of a hierarchical (lexicographic) quadratic program, written\n"

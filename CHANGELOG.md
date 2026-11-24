@@ -22,6 +22,10 @@ after the release of the umbrella whose packages it built.
   Solver of the master problem of the bundle methods based on BDMinQuad),
   depending on `libsmspp`
 
+- `libsmspp-gab`, the package of the new module
+  `GeneralizedAssignmentBlock` (the Block of the generalized assignment
+  problem), depending on `libsmspp-bkb`
+
 - `libsmspp-csp`, the package of the new module `CSPBlock` (the Block of
   the constraint satisfaction problems of constraint programming),
   depending on `libsmspp`
