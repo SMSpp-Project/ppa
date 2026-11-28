@@ -217,6 +217,11 @@ TOOLS = [
      "delay-constrained routing solver of SMS++",
      "sfdcrblock_solver reads a single-flow delay-constrained routing\n"
      "problem from a netCDF file and solves it."),
+    ("smspp-csp", ["cspblock_solver"],
+     "constraint programming solver of SMS++",
+     "cspblock_solver reads a constraint satisfaction or optimization\n"
+     "problem in the FlatZinc or netCDF format and solves it with the\n"
+     "Solvers of its configuration, by default CP-SAT through MiniZinc."),
     ("smspp-tools", ["block_solver", "chgcfg"],
      "generic solver and configuration editor of SMS++",
      "block_solver reads any Block from a netCDF file and solves it with the\n"

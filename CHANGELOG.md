@@ -12,6 +12,9 @@ after the release of the umbrella whose packages it built.
 
 ### Added
 
+- `smspp-csp`, the package of the new tool `cspblock_solver` (the solver of
+  `CSPBlock`, which reads FlatZinc and netCDF)
+
 - `ablemon/`, the source package of abLEMON 1.9.0, the maintained fork of
   LEMON that `MCFLemonSolver` needs, which no Ubuntu series carries:
   `libablemon1.9` and `ablemon-dev`, built for the series of the PPA by
