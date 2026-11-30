@@ -222,6 +222,12 @@ TOOLS = [
      "cspblock_solver reads a constraint satisfaction or optimization\n"
      "problem in the FlatZinc or netCDF format and solves it with the\n"
      "Solvers of its configuration, by default CP-SAT through MiniZinc."),
+    ("smspp-trace", ["trace"],
+     "trace of the search of the Solvers of SMS++",
+     "trace solves a DIMACS CNF or WCNF, MPS or LP file with each Solver of a\n"
+     "BlockSolverConfig in turn and writes the steps of its search (SAT\n"
+     "decisions and conflicts, branch-and-bound nodes, MIP bounds) as JSON\n"
+     "lines."),
     ("smspp-tools", ["block_solver", "chgcfg"],
      "generic solver and configuration editor of SMS++",
      "block_solver reads any Block from a netCDF file and solves it with the\n"

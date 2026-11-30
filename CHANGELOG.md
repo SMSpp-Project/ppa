@@ -12,6 +12,9 @@ after the release of the umbrella whose packages it built.
 
 ### Added
 
+- `smspp-trace`, the package of the new tool `trace`, which writes the
+  search of the Solvers of SMS++ on a DIMACS, MPS or LP file as JSON lines
+
 - `smspp-csp`, the package of the new tool `cspblock_solver` (the solver of
   `CSPBlock`, which reads FlatZinc and netCDF)
 
